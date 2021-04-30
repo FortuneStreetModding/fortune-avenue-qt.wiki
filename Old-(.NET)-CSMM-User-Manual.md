@@ -1,3 +1,5 @@
+## By Deflaktor
+
 First of all, you need to open the Custom Street Map Manager under Tools -> Open CSMM.
 ![CSMM_Open.png](https://user-images.githubusercontent.com/4169014/95120181-71ea7880-074d-11eb-95ed-79b688b024fe.png)
 
