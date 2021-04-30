@@ -393,7 +393,7 @@ Adjust the Appearance of UI Colors
 +----------------------+--------+-----------------------------------------------+-----------------------------------------------+change the color of GUI elements. Shops, the roulette in Dart of Gold, the mini-map, and tiles+-----------------+                                 
 |Tangerine (Unused)    |00413868|FA BE 00 FF                                    |XX YY ZZ FF                                    |owned by players are controlled by textures that need to be edited separately. Texture editing|                 |
 |                      +--------+-----------------------------------------------+-----------------------------------------------+is not within the scope of this guide, but there is a a folder with relevant textures for the |- Deflaktor      |
-|                      |004138AC|FA BE 00 FF                                    |XX YY ZZ FF                                    |character colors. You can find it in the `External Links`_ section at the bottom of this page.- MysticMismagius|
+|                      |004138AC|FA BE 00 FF                                    |XX YY ZZ FF                                    |character colors. You can find it in the `External Links`_ section at the bottom of this page.|- MysticMismagius|
 +----------------------+--------+-----------------------------------------------+-----------------------------------------------+                                                                                              +-----------------+                                 
 |Orange                |0041386C|FF 78 1E FF                                    |XX YY ZZ FF                                    |                                                                                              |                 |
 |                      +--------+-----------------------------------------------+-----------------------------------------------+                                                                                              |- Deflaktor      |
@@ -422,7 +422,7 @@ Adjust the Appearance of UI Colors
 |Burgundy (Unused)     |00413884|AA 14 3C FF                                    |XX YY ZZ FF                                    |                                                                                              |                 |
 |                      +--------+-----------------------------------------------+-----------------------------------------------+                                                                                              |- Deflaktor      |
 |                      |004138C8|AA 14 3C FF                                    |XX YY ZZ FF                                    |                                                                                              |- MysticMismagius|
-+----------------------+--------+-----------------------------------------------+-----------------------------------------------+----------------------------------------------------------------------------------------------+-----------------+                                 
++----------------------+--------+-----------------------------------------------+-----------------------------------------------+----------------------------------------------------------------------------------------------+-----------------+                                                                  
 
 Who Gets What Colors?
 #####################
