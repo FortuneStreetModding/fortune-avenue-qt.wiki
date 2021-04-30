@@ -1,3 +1,5 @@
+## By Deflaktor
+
 # Info
 
 In this page there are some important virtual addresses stored.
