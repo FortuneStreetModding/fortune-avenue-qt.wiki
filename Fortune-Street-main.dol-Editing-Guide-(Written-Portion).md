@@ -188,7 +188,7 @@ Yes, this is a lot of files and a lot of work. It’s still far better than havi
 
 ## External Links
 
-* [Fortune Street main.dol Editing Guide (Tabular Portion)](https://github.com/FortuneStreetModding/FortuneAvenue/wiki/Fortune-Street-main.dol-Editing-Guide-(Tabular-Portion))
+* [Fortune Street main.dol Editing Guide (Tabular Portion)](https://github.com/FortuneStreetModding/fortune-avenue-qt/wiki/Fortune-Street-main.dol-Editing-Guide-(Tabular-Portion))
 
 * [Online Hexadecimal Calculator](https://www.calculator.net/hex-calculator.html)
 
