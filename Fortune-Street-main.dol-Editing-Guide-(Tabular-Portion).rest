@@ -5,7 +5,7 @@ With codes from Deflaktor, Nikkums, and Noah Schroeder
 
 The tabular portion of the Fortune Street main.dol editing guide is where all the main.dol edits that the Custom Street modding community has discovered so far are located. I figured out that there was an error with one of the tables I was trying to render, which allowed more tables to be rendered at once. Hopefully this means I can have more of the guide in one page. I'll aim for having the entire guide in one page if at all possible!
 
-If you haven't read the written portion of this guide yet, `please click here to do so before you continue. <https://github.com/FortuneStreetModding/FortuneAvenue/wiki/Fortune-Street-main.dol-Editing-Guide-(Written-Portion)>`_ The written portion contains important information about the main.dol editing process.
+If you haven't read the written portion of this guide yet, `please click here to do so before you continue. <https://github.com/FortuneStreetModding/fortune-avenue-qt/wiki/Fortune-Street-main.dol-Editing-Guide-(Written-Portion)>`_ The written portion contains important information about the main.dol editing process.
 
 *****************
 Table of Contents
@@ -1051,7 +1051,7 @@ Venture Card Decks
 External Links
 **************
 
-`The Written Portion of the Fortune Street main.dol Editing Guide on this Wiki <https://github.com/FortuneStreetModding/FortuneAvenue/wiki/Fortune-Street-main.dol-Editing-Guide-(Written-Portion)>`_
+`The Written Portion of the Fortune Street main.dol Editing Guide on this Wiki <https://github.com/FortuneStreetModding/fortune-avenue-qt/wiki/Fortune-Street-main.dol-Editing-Guide-(Written-Portion)>`_
 
 `Online Hexadecimal Calculator <https://www.calculator.net/hex-calculator.html>`_
 
