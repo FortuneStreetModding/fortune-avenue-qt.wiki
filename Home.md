@@ -4,7 +4,7 @@ Fortune-avenue-qt is a cross-platform port for Fortune Avenue. Releases are at h
 
 This wiki has 11 guides:
 
-* [Fortune Avenue User Manual](https://github.com/FortuneStreetModding/fortune-avenue-qt/wiki/Fortune-Avenue-User-Manual)
+* [Old (.NET) Fortune Avenue User Manual](https://github.com/FortuneStreetModding/fortune-avenue-qt/wiki/Old-(.NET)-Fortune-Avenue-User-Manual)
 * [Old (.NET) CSMM User Manual](https://github.com/FortuneStreetModding/fortune-avenue-qt/wiki/Old-(.NET)-CSMM-User-Manual)
 * [Extracting, Modifying, and Recompressing the Fortune Street ISO](https://github.com/FortuneStreetModding/fortune-avenue-qt/wiki/Extracting,-Modifying,-and-Recompressing-the-Fortune-Street-ISO)
 * [Getting Started with the Fortune Street Filesystem](https://github.com/FortuneStreetModding/fortune-avenue-qt/wiki/Getting-Started-with-the-Fortune-Street-Filesystem)
