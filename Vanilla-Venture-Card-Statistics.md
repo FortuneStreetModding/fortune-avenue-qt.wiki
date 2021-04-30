@@ -1,3 +1,5 @@
+## By Deflaktor
+
 This table shows for each venture card in how many different vanilla maps it has been enabled.
 
 |  ID | Description                                                                                                        | Standard Maps Activated Count | Easy Maps Activated Count | Total Activated Count |
