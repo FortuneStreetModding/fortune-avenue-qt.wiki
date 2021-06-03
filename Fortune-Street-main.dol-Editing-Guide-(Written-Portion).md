@@ -177,7 +177,7 @@ If you use CSMM, you will need to add one or two more copies to your main.dol fo
 
 If you use both the NTSC and PAL versions of the game, then you will have to double the amount of copies you use. Your vanilla, edited, and applicable CSMM versions of the main.dol will each need an additional copy, so they each have one copy for Fortune/Itadaki Street and one for Boom Street.
 
-[As mentioned earlier,](#extraction-and-injection) only the ".dol extension matters to the filesystem manager, so don't feel obligated to name all of these backup files "main.dol". They should each have a name that indicates the necessary information so you don't get them mixed up. For example, here's what my main.dol folder looks like:
+[As mentioned earlier,](#extraction-and-injection) only the ".dol" extension matters to the filesystem manager, so don't feel obligated to name all of these backup files "main.dol". They should each have a name that indicates the necessary information so you don't get them mixed up. For example, here's what my main.dol folder looks like:
 
 <p align="center">
 <img src="https://cdn.discordapp.com/attachments/830680358391250985/830699061593505792/Screen_Shot_2021-04-11_at_3.01.12_AM.png" width="675">
