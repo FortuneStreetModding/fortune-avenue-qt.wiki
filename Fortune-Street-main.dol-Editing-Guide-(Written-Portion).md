@@ -23,7 +23,7 @@ With codes from Deflaktor, Nikkums, and Noah Schroeder
 
 **What is the main.dol? Why might one want to edit it?**
 
-The main.dol is the main executable file in Wii and Gamecube games. Every game has this file in it, and in most games it contains game logic and variables. If you need a short overview of the kinds of things that can be reprogrammed with the main.dol, review the table of contents. One can substantially change the way the game plays by editing the main.dol, so being able to edit it effectively is a valuable tool for any modder. 
+The main.dol is the main executable file in Wii and Gamecube games. Every game has this file in it, and in most games it contains game logic and variables. If you need a short overview of the kinds of things that can be reprogrammed with the main.dol, review the table of contents in the [tabular portion of this guide.](https://github.com/FortuneStreetModding/fortune-avenue-qt/wiki/Fortune-Street-main.dol-Editing-Guide-(Tabular-Portion)) One can substantially change the way the game plays by editing the main.dol, so being able to edit it effectively is a valuable tool for any modder. 
 
 **What external programs do I need to edit the main.dol?**
 
