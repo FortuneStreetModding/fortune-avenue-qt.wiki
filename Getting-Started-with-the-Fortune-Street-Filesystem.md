@@ -25,7 +25,7 @@ There are many methods to do this, but if you have never done it before, see our
 ### Important Folders in the Filesystem and What They Do
 |    Folder   | Function                                                                                                         |
 |:-----------:|:-----------------------------------------------------------------------------------------------------------------|
-| bg          | Holds backgrounds and their data. Fortune Street always uses /langEN but folder use depends on system<br> language in Boom Street. Itadaki Street uses the base folder.|
+| bg          | Holds backgrounds and their data. Fortune Street always uses /langEN but folder use depends on system language in Boom Street. Itadaki Street uses the base folder.|
 | chance_card | Holds assets for each of the 128 chance cards.                                                                   |
 | chara       | Holds the character model data.                                                                                  |
 | common      | Holds the stage curtain effect, loading screen images, and save/load dialogue information.                       |
