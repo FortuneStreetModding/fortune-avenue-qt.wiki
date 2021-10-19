@@ -1,6 +1,6 @@
 Welcome to the Fortune Avenue wiki!
 
-Fortune Avenue Qt is a cross-platform port of Fortune Avenue, [which can be downloaded by clicking here.](https://github.com/FortuneStreetModding/fortune-avenue-qt/releases.)
+Fortune Avenue Qt is a cross-platform port of Fortune Avenue. [Click here to go to the Releases page and view the latest versions.](https://github.com/FortuneStreetModding/fortune-avenue-qt/releases.)
 
 This wiki has 11 guides:
 
