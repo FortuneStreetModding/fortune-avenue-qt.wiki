@@ -37,7 +37,7 @@ Some of the virtual addresses do not have a physical address. This means that th
 * https://github.com/aldelaro5/Dolphin-memory-engine
 * https://github.com/JoshuaMKW/pyiiasmh
 **Ghidra**
-* https://ghidra-sre.org/
+* https://ghidra-sre.org/ current version of the ghidra shared project is 10.0.2
 * https://github.com/aldelaro5/ghidra-gekko-broadway-lang
 * https://github.com/Cuyler36/Ghidra-GameCube-Loader
 
