@@ -349,7 +349,7 @@ Now that it looks okay, let's **add the Intro and Switch camera files**. You can
 </p>
 
 ### Converting from BRRES to CMPRES and saving the file
-This, so far, is fantastic! But we have a .brres file that we need to turn into a .cmpres file. These file types are roughly the same but .cmpres files, as their name suggests, are compressed versions. Luckily, BrawlCrate can handle this natively. **Select the main node in the left panel** (the one that I named bg003_EN.brres), then on the right side, under **Misc**, change **Compression** to **ExtendedLZ77**. 
+This, so far, is fantastic! But we have a .brres file that we need to turn into a .cmpres file. These file types are roughly the same but .cmpres files, as their name suggests, are compressed versions. Luckily, BrawlCrate can handle this natively. **Select the main node in the left panel** (the one that I named bg003_EN.brres), then on the right side, under **Misc**, change **Compression** to **LZ77** or **ExtendedLZ77**. 
 
 Finally, **save the CMPRES file** by going to **File > Save As**. Change the Save as Type dropdown to All Files, then update the extension of the file to be .cmpres.
 
