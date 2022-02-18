@@ -100,19 +100,19 @@ Character files can be found in the `/files/chara` folder, and the icons are in 
 #### Super Mario
 |  Character  | Abbreviation | Character Filename | Icon Filename |
 |:-----------:|:------------:|:------------------:|:-------------:|
-|   Birdo     |      ctr     | ch_dq_ctr.brres | ui_game_f_ctr.arc |
-|   Bowser    |      cpa     | ch_dq_cpa.brres | ui_game_f_cpa.arc |
-|  Bowser Jr. |      cpj     | ch_dq_cpj.brres | ui_game_f_cpj.arc |
-|    Daisy    |      dzy     | ch_dq_dzy.brres | ui_game_f_dzy.arc |
-| Diddy Kong  |      ddk     | ch_dq_ddk.brres | ui_game_f_ddk.arc |
-| Donkey Kong |      dkk     | ch_dq_dkk.brres | ui_game_f_dkk.arc |
-|   Luigi     |      lig     | ch_dq_lig.brres | ui_game_f_lig.arc |
-|   Mario     |      mro     | ch_dq_mro.brres | ui_game_f_mro.arc |
-|   Peach     |      pch     | ch_dq_pch.brres | ui_game_f_pch.arc |
-|    Toad     |      knp     | ch_dq_knp.brres | ui_game_f_knp.arc |
-|   Waluigi   |      wlg     | ch_dq_wlg.brres | ui_game_f_wlg.arc |
-|    Wario    |      wro     | ch_dq_wro.brres | ui_game_f_wro.arc |
-|    Yoshi    |      yss     | ch_dq_yss.brres | ui_game_f_yss.arc |
+|   Birdo     |      ctr     | ch_nt_ctr.brres | ui_game_f_ctr.arc |
+|   Bowser    |      cpa     | ch_nt_cpa.brres | ui_game_f_cpa.arc |
+|  Bowser Jr. |      cpj     | ch_nt_cpj.brres | ui_game_f_cpj.arc |
+|    Daisy    |      dzy     | ch_nt_dzy.brres | ui_game_f_dzy.arc |
+| Diddy Kong  |      ddk     | ch_nt_ddk.brres | ui_game_f_ddk.arc |
+| Donkey Kong |      dkk     | ch_nt_dkk.brres | ui_game_f_dkk.arc |
+|   Luigi     |      lig     | ch_nt_lig.brres | ui_game_f_lig.arc |
+|   Mario     |      mro     | ch_nt_mro.brres | ui_game_f_mro.arc |
+|   Peach     |      pch     | ch_nt_pch.brres | ui_game_f_pch.arc |
+|    Toad     |      knp     | ch_nt_knp.brres | ui_game_f_knp.arc |
+|   Waluigi   |      wlg     | ch_nt_wlg.brres | ui_game_f_wlg.arc |
+|    Wario    |      wro     | ch_nt_wro.brres | ui_game_f_wro.arc |
+|    Yoshi    |      yss     | ch_nt_yss.brres | ui_game_f_yss.arc |
 
 #### Cameo Characters
 These characters appear in-game but not in a playable capacity; as such, they do not have player icons.
